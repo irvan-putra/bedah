@@ -2045,6 +2045,10 @@ function Canvas() {
                     <p>Comments: leading comments, JSDoc and docstrings are attached to the declaration they sit above ({CM_DECLS.filter((d) => d.doc).length} declarations). They are the author's words, shown with their source line, and never create a relation. Markdown mentions of a file or declaration in backticks are listed as text mentions ({CM_DOCREFS.length}); they are not code relations and nothing here says the prose is true.</p>
                     <p>None of these is a proven runtime call. Generated files (code.ts, codemap.ts) are not broken down.</p>
                 </div>
+                <span className="rc-menu-head">Research notes</span>
+                <div className="rc-menu-detail">
+                    <p>Notes and proposals that are not built into this canvas live in <code>docs/research/</code> in the repo. One of them has an illustrated page: <a href="https://vanipy.com/bedah/naming/" target="_blank" rel="noreferrer">tanya, tegak, muatan - naming a project's parts by what they need</a> (20 Nov 2026, a proposal, not a feature).</p>
+                </div>
                 <span className="rc-menu-head">About / history</span>
                 <div className="rc-menu-detail">
                     <p>This canvas was extracted once from the tindak review canvas on Nov 14, 2026 - extraction commit <a href="https://github.com/irvan-putra/bedah/commit/a40a5e6c7891c6fe43b4a80d95a4e2a3a0d802f7" target="_blank" rel="noreferrer">a40a5e6</a>, with the copied content pinned at tindak fbd0213 (sections) and 1f6ba2f (component/code layers). The extraction was a copy, not a move: the original page kept serving, unaltered by it, at <a href="https://vanipy.com/tindak/review/" target="_blank" rel="noreferrer">vanipy.com/tindak/review</a>, and the original's source had no later commits as of Nov 15, 2026.</p>
