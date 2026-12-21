@@ -87,7 +87,7 @@ const DEFAULT_POS: Record<string, Pos> = {
 // Runnable container: the canvas web app. The generators are hand-run CLIs;
 // build/deploy and repo docs stay one honestly-labeled supporting group,
 // not runtime architecture. Solid lines are observed flows; one-time
-// history (the intodo extraction) is documented in the Menu's About /
+// history (the tindak extraction) is documented in the Menu's About /
 // history section, not drawn as a live link on the map.
 //
 // The container and system bands are true semantic zoom: instead of
@@ -1738,7 +1738,7 @@ function Canvas() {
                 <li>Your view, review marks and findings are remembered in this browser's local storage on this static page. Cards stay fixed in place.</li>
                 <li>Not synced across devices; clearing browser storage resets them.</li>
                 <li>Public repo content only, generated from irvan-putra/bedah @ {COMMIT_SHORT} on Nov 14, 2026; nothing is sent anywhere or published with this page, and nothing here changes the repo.</li>
-                <li>Marks made on the old intodo review page stay under that page's own storage keys and do not carry over here.</li>
+                <li>Marks made on the earlier review page stay under that page's own storage keys and do not carry over here.</li>
                 <li>Long-term ownership (export, backup) is an open question, not a claim.</li>
             </ul>
         </CardShell>,
@@ -2047,8 +2047,8 @@ function Canvas() {
                 </div>
                 <span className="rc-menu-head">About / history</span>
                 <div className="rc-menu-detail">
-                    <p>This canvas was extracted once from the intodo review canvas on Nov 14, 2026 - extraction commit <a href="https://github.com/irvan-putra/bedah/commit/a40a5e6c7891c6fe43b4a80d95a4e2a3a0d802f7" target="_blank" rel="noreferrer">a40a5e6</a>, with the copied content pinned at intodo fbd0213 (sections) and 1f6ba2f (component/code layers). The extraction was a copy, not a move: the original page kept serving, unaltered by it, at <a href="https://vanipy.com/tindak/review/" target="_blank" rel="noreferrer">vanipy.com/tindak/review</a> (then vanipy.com/intodo/review), and the original's source had no later commits as of Nov 15, 2026.</p>
-                    <p>That relationship used to be drawn as a dashed edge on the system map. It is one-time history, not a live link - nothing on this page fetches from intodo - so it is documented here while the map shows only the current system.</p>
+                    <p>This canvas was extracted once from the tindak review canvas on Nov 14, 2026 - extraction commit <a href="https://github.com/irvan-putra/bedah/commit/a40a5e6c7891c6fe43b4a80d95a4e2a3a0d802f7" target="_blank" rel="noreferrer">a40a5e6</a>, with the copied content pinned at tindak fbd0213 (sections) and 1f6ba2f (component/code layers). The extraction was a copy, not a move: the original page kept serving, unaltered by it, at <a href="https://vanipy.com/tindak/review/" target="_blank" rel="noreferrer">vanipy.com/tindak/review</a>, and the original's source had no later commits as of Nov 15, 2026.</p>
+                    <p>That relationship used to be drawn as a dashed edge on the system map. It is one-time history, not a live link - nothing on this page fetches from tindak - so it is documented here while the map shows only the current system.</p>
                 </div>
 
                     <>

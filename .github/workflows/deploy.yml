@@ -1,5 +1,5 @@
 # Build the review canvas and deploy it to GitHub Pages from an artifact,
-# on every canvas change. Carried over from intodo's review-pages.yml with
+# on every canvas change. Carried over from tindak's review-pages.yml with
 # the same two-job security shape; the gh-pages staging step is gone because
 # this repo's whole site IS the canvas, so the artifact deploys at the root.
 #

@@ -3,7 +3,7 @@
 A full-screen review canvas that reviews its own repository. The cards,
 diagrams and code facts on the page describe this repo's source at the
 pinned commit, so the page is both the review surface and the thing under
-review. Extracted from the intodo (now tindak) review canvas, which keeps its own
+review. Extracted from the tindak review canvas, which keeps its own
 unchanged page at <https://vanipy.com/tindak/review/>.
 
 Live at <https://vanipy.com/bedah/>.
@@ -20,7 +20,7 @@ Live at <https://vanipy.com/bedah/>.
   browser only (localStorage), nothing is sent anywhere.
 - Relationship lines labeled as references come from a static name/import
   scan at the pinned commit, not proven runtime calls. One-time history
-  (the intodo extraction) is documented in the page's Menu under
+  (the tindak extraction) is documented in the page's Menu under
   "About / history", not drawn on the map.
 
 ## Content and honesty
@@ -123,7 +123,7 @@ pushed.
 
 ## Not in this repo
 
-- The tindak applications (formerly intodo: Android app, DeltaChat mini-app,
+- The tindak applications (Android app, DeltaChat mini-app,
   feed tools, the native Android canvas view) stay in
   [irvan-putra/tindak](https://github.com/irvan-putra/tindak). This repo
   holds only the canvas, its generated content, and its publish pipeline.
