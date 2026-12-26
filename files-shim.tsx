@@ -45,15 +45,6 @@ export function useLocalState<T>(key: string, initial: T, validate?: (v: unknown
     const [value, setValue] = useState<T>(() => {
         try {
             let raw = window.localStorage.getItem(storageKey);
-            if (raw == null) {
-                // Keys written by older builds keep their data: copy once, then remove.
-                const legacy = window.localStorage.getItem(`vana-review.${key}`);
-                if (legacy != null) {
-                    window.localStorage.setItem(storageKey, legacy);
-                    window.localStorage.removeItem(`vana-review.${key}`);
-                    raw = legacy;
-                }
-            }
             if (raw == null) return initial;
             const parsed: unknown = JSON.parse(raw);
             if (validate && !validate(parsed)) throw new Error('saved shape not recognized');
