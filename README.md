@@ -139,3 +139,5 @@ One line per open item, and the line points at the issue that carries it.
 - [#2 Mutation testing: the gate, the weekly run and the first measurement](https://github.com/irvan-putra/bedah/issues/2)
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
+- [#1 Endless Paper: what to take beyond the canvas, and what stays evidence](https://github.com/irvan-putra/bedah/issues/1)
+- [#2 Mutation testing: the gate, the weekly run and the first measurement](https://github.com/irvan-putra/bedah/issues/2)
