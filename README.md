@@ -6,8 +6,6 @@ pinned commit, so the page is both the review surface and the thing under
 review. Extracted from the tindak review canvas, which keeps its own
 unchanged page at <https://vanipy.com/tindak/review/>.
 
-Live at <https://vanipy.com/bedah/>.
-
 ## What it is
 
 - A static React + esbuild page. No backend, no platform dependency
